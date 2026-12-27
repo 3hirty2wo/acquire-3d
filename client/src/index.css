@@ -10,7 +10,7 @@ body,
   margin: 0;
   padding: 0;
   overflow: hidden;
-  background: radial-gradient(circle at 50% 38%, #182133 0%, #0d121d 60%, #070a10 100%);
+  background: radial-gradient(circle at 65% 24%, #252b42 0%, #141b2c 42%, #0a0e18 80%, #060911 100%);
   font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
 }
 

@@ -31,7 +31,7 @@ export const App: React.FC = () => {
 
       {isHqPreviewMode && !room && (
         <div className="fixed top-4 left-4 z-30 flex items-center gap-2 rounded-xl bg-slate-900/85 backdrop-blur-md border border-slate-700 px-3.5 py-2 text-xs text-slate-200 shadow-xl">
-          <span className="font-semibold text-amber-300">2023 新版 7 座酒店模型 360° 检阅</span>
+          <span className="font-semibold text-amber-300">傍晚微缩城市地界 &amp; 写实酒店样板间</span>
           <a
             href="/"
             className="ml-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-2.5 py-1 transition"
